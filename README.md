@@ -1,51 +1,60 @@
-# Hi, I'm Rohit Sharma
+![Rohit Sharma — Software Developer](./rohit-profile-hero.gif)
 
-**Software Developer | Web Application Development & Python Automation**
-
-Based in Jaipur, Rajasthan, India. I build responsive web applications, reusable frontend components, and reliable automation tools. I enjoy solving practical problems through maintainable software.
-
-[Portfolio](https://portfolio-rohit2708.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/itsroh1t/) · [MyToolsLink](https://mytoolslink.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rohit2708.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsroh1t/) [![Repositories](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsroh1t?tab=repositories)
 
 ## About me
 
-- Software Developer at Phoenix Advanced Softwares Pvt. Ltd. (Oct 2025 – Present).
-- B.Tech in Computer Science & Engineering, 2025.
-- Focused on Next.js, Python browser automation, REST API integration, and responsive web development.
-- Practical exposure to backend development and MySQL database integration.
+Software Developer at **Phoenix Advanced Software Pvt. Ltd.** in Jaipur, India, with over one year of professional experience in web application development and Python automation. I build responsive applications, reusable automation workflows, integrate REST APIs, and work with browser, mobile and virtual machine environments. My current focus is Next.js, Python, Selenium and Playwright.
 
-## Technical stack
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Technical toolkit
 
 | Area | Technologies |
-| --- | --- |
-| Web development | Next.js, React.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS |
-| Automation | Python, Selenium, Playwright, Botasaurus, ADB, Appium |
-| APIs & databases | REST APIs, MySQL; practical exposure to Node.js, Express.js, Flask, FastAPI |
-| Tools | Git, GitHub, Postman, VS Code, VirtualBox, OCR |
+| :--- | :--- |
+| **Core focus** | ![Next.js, Python, Selenium](https://skillicons.dev/icons?i=nextjs,python,selenium&theme=dark) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
+| **Web development** | ![React, JavaScript, TypeScript, Tailwind, HTML, CSS](https://skillicons.dev/icons?i=react,js,ts,tailwind,html,css&theme=dark) |
+| **Backend & databases (practical exposure)** | ![Node.js, Express, Flask, FastAPI, MySQL](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mysql&theme=dark) · REST APIs |
+| **Automation** | Selenium · Playwright · Botasaurus · ADB · Appium · OCR |
+| **Development tools** | ![Git, GitHub, Postman, VS Code](https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark) · VirtualBox |
 
-## Selected personal projects
+## Professional experience
 
-### MyToolsLink — Online Utility & Calculator Platform
-An online platform for calculators, converters, and digital utilities. Built with Next.js, TypeScript, React.js and Tailwind CSS, with reusable components, SEO metadata, sitemap, and Google Search Console monitoring.
+### Software Developer — Phoenix Advanced Software Pvt. Ltd.
+**Oct 2025 – Present · Jaipur, India**
 
-[Live website](https://mytoolslink.com/) — source code is private.
+- Develop and maintain business websites and internal web applications using responsive, reusable components.
+- Integrate REST APIs and work with CRUD operations, MySQL, testing and debugging.
+- Develop reusable Python browser automation workflows using Selenium, Playwright and Botasaurus, with practical exposure to mobile automation using ADB and Appium.
+- Work on virtual machine provisioning, cloning, resource configuration and lifecycle management using VirtualBox.
 
-### Developer Portfolio
-A personal website showcasing my professional experience, technical skills and projects.
+**Selected public websites — professional contributions**
 
-[Live portfolio](https://portfolio-rohit2708.vercel.app/) · [Repository](https://github.com/itsroh1t/my-portfolio)
+[articlegrip.com](https://articlegrip.com/) · [thevitalways.com](https://thevitalways.com/) · [coutureleague.com](https://coutureleague.com/) · [europeantales.com](https://europeantales.com/) · [techizard.com](https://techizard.com/)
 
-## Professional focus
+[therichtalks.com](https://therichtalks.com/) · [theroamingmonkey.com](https://theroamingmonkey.com/) · [theukstories.co.uk](https://theukstories.co.uk/) · [ads-circle.com](https://ads-circle.com/) · [adotizing.com](https://adotizing.com/)
 
-- Responsive web applications and internal software tools
-- Browser and mobile automation, reusable scripts, and debugging
-- API integration, database interactions, and virtual machine automation
+### Full Stack Developer Intern — Digital Whopper Pvt. Ltd.
+**Jul 2025 – Oct 2025 · Jaipur, India**
 
-## GitHub activity
+Built responsive interfaces and reusable frontend components, assisted with REST API integrations, and participated in testing and debugging. **HTML · CSS · JavaScript · React · Tailwind CSS**
 
-Explore my [repositories](https://github.com/itsroh1t?tab=repositories) and the contribution graph below for my latest work.
+## Selected work & projects
 
-## Connect
+| Project | What I worked on | Links |
+| :--- | :--- | :--- |
+| **MyToolsLink** | Online calculators and digital utilities using Next.js, React, TypeScript and Tailwind CSS; SEO metadata, sitemap and search indexing. | [Live website](https://mytoolslink.com/) |
+| **Developer Portfolio** | Responsive professional portfolio showcasing my skills, experience and projects. | [Live demo](https://portfolio-rohit2708.vercel.app/) · [Repository](https://github.com/itsroh1t/my-portfolio) |
+| **Browser Automation Framework** | Reusable Python automation scripts for browser workflows, dynamic elements and form interactions, with modular structure and exception handling. | Project overview |
+| **Task Management System** | Responsive task management interface using React, JavaScript and Tailwind CSS. | Project overview |
+| **Virtual Machine Automation** | Professional work involving VirtualBox VM provisioning, cloning and lifecycle management. | Company work |
 
-[LinkedIn](https://www.linkedin.com/in/itsroh1t/) · [Portfolio](https://portfolio-rohit2708.vercel.app/)
+Company work is described at a high level; proprietary source code and confidential details are not published here.
+
+## Education & training
+
+**B.Tech — Computer Science & Engineering** · Arya College of Engineering & Research Centre, Jaipur · 2025 · **CGPA: 7.28/10**
+
+**Learn and Build** · 45-day offline summer internship in Full Stack Web Development (MERN) · Aug–Sep 2023
+
+## Let's connect
+
+I'm interested in software development, web application development and Python automation opportunities. Visit my [portfolio](https://portfolio-rohit2708.vercel.app/) or connect with me on [LinkedIn](https://www.linkedin.com/in/itsroh1t/).
