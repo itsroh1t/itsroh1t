@@ -1,4 +1,4 @@
-![Rohit Sharma — Software Developer](./rohit-profile-hero.gif)
+![Rohit Sharma — Software Developer](./Rohit_Sharma_Developer_Banner.gif)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rohit2708.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsroh1t/) [![Repositories](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsroh1t?tab=repositories)
 
